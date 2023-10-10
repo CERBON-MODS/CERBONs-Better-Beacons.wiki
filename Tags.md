@@ -1,0 +1,7 @@
+This mod adds three different block tags: beacon_redirect, beacon_transparency and beacon_transparent. Each of them with a different purpose, of course. There explanations can be seen below.
+
+| Id                                 | Path                                                              | Description
+| -----------                        | -----------                                                       | -----------
+| `beacon_redirect`                  | `data/better_beacons/tags/blocks/beacon_redirect.json`            | Used to indicate which blocks can redirect the beacon's beam. Please note that the block MUST have a direction property. This means that even if a block can be placed facing different directions, it does not necessarily mean that it has the required direction property. One example is the Minecraft logs.
+| `beacon_transparency`              | `data/better_beacons/tags/blocks/beacon_transparency.json`        | Used to indicate which blocks can make the beacon's beam transparent: change its alpha value to make it more transparent, or even invisible.
+| `beacon_transparent`               | `data/better_beacons/tags/blocks/beacon_transparent.json`         | Used to indicate which blocks the beacon beam can pass through, allowing it to remain active even when these blocks are in its path.
