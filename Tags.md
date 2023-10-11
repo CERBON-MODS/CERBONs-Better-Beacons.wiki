@@ -1,4 +1,4 @@
-This mod adds three different block tags: beacon_redirect, beacon_transparency and beacon_transparent. Each of them with a different purpose, of course. There explanations can be seen below.
+This mod adds three different block tags: `beacon_redirect`, `beacon_transparency` and `beacon_transparent`. Each of them with a different purpose, of course. There explanations can be seen below.
 
 | Id                                 | Path                                                              | Description
 | -----------                        | -----------                                                       | -----------
