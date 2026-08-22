@@ -75,3 +75,7 @@ If you want to override a specific file, create a datapack and inside the folder
   ]
 }
 ```
+
+## Example Datapack
+[Better_Beacons_Datapack.zip](https://github.com/user-attachments/files/31325342/Better_Beacons_Datapack.zip)
+
